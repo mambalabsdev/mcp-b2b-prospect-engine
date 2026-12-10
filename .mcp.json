@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-b2b-prospect-engine"
+        "@mambalabsdev/mcp-b2b-prospect-engine@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
