@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Prospect Engine](https://apify.com/mambalabs/b2b-prospect-engine) actor on Apify.
 
+![Prospect Engine output sample](docs/screenshots/b2b-prospect-engine.png)
+
 Four modes in one actor: enrich companies you already have, discover who is hiring for your keywords, find contacts at a company, or run the whole chain end to end with an ICP gate in the middle.
 
 ## Install
